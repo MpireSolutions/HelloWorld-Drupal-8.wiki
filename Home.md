@@ -25,7 +25,7 @@ Step 5. Read the requirements below...
 * A list of hyperlinked titles to all nodes that are of Hello World Article type, and are tagged with "Enabled" terms from the Sections vocabulary, should appear below the "Hello World!" text on Hello World Article pages.
 * When viewing a Hello World Article on the Drupal site, the phrase "Content starts here!" should appear in an italic typeface as the first line of content on the page. 
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/PWLzO4d"><a href="//imgur.com/PWLzO4d"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](https://imgur.com/a/PWLzO4d)
 
 All of this functionality needs to be contained in one Drupal module. The only module's dependencies should be Drupal core modules and the content_type_vocab_hello_world module.
 Additionally, the Views module cannot be used for this exercise.
